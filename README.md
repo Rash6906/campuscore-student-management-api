@@ -1,0 +1,1 @@
+# campuscore-student-management-api
